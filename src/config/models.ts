@@ -22,6 +22,43 @@ export const MODELS: IModel[] = [
 		},
 	},
 	{
+		name: "waiIllustriousSDXL_v16",
+		params: {
+			prefix_prompt: "",
+			postfix_prompt: "",
+			negative_prompt: "bad quality,worst quality,worst detail,sketch,censor,",
+			steps: 30,
+			cfg_scale: 7,
+			clip_skip: 2,
+			width: 1024,
+			height: 1360,
+			sampler_name: "Euler a",
+			hr_upscaler: "4x-AnimeSharp",
+			hr_scale: 1.5,
+			hr_second_pass_steps: 20,
+			denoising_strength: 0.35,
+		},
+	},
+	{
+		name: "realvisxlV5",
+		params: {
+			prefix_prompt: "",
+			postfix_prompt: "",
+			negative_prompt:
+				"(octane render, render, drawing, anime, bad photo, bad photography:1.3), (worst quality, low quality, blurry:1.2), (bad teeth, deformed teeth, deformed lips), (bad anatomy, bad proportions:1.1), (deformed iris, deformed pupils), (deformed eyes, bad eyes), (deformed face, ugly face, bad face), (deformed hands, bad hands, fused fingers), morbid, mutilated, mutation, disfigured",
+			steps: 5,
+			cfg_scale: 1.5,
+			clip_skip: 1,
+			width: 896,
+			height: 1152,
+			sampler_name: "DPM++ SDE",
+			hr_upscaler: "4x_NMKD-Superscale-SP_178000_G",
+			hr_scale: 1.5,
+			hr_second_pass_steps: 3,
+			denoising_strength: 0.5,
+		},
+	},
+	{
 		name: "novaRealityXL_v9",
 		params: {
 			prefix_prompt: "",
